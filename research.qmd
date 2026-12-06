@@ -23,3 +23,9 @@ format:
 - **Aggarwal, D.**, Gupta, A., Tyagi, K., & Bhatia, D. Personal memory in the digital age: A scoping review of social media posting effects.
 
 - **Aggarwal, D.**, Kaurr, R., & Kaur, A. Social Media Usage, Affective Experiences and Mental Health amongst Young Adults of Northern India.
+
+### Pre-registrations
+
+- **Aggarwal, D.**, & Bhardwaj, S. (2026, October 30). Verification Report: Mutual interplay between cognitive offloading and secondary task performance. Available at OSF: <https://doi.org/10.17605/OSF.IO/W5BEA>
+
+- Koukouvinis, S., Wimber, M., & **Aggarwal, D.** (2025, June 6). Directionality of associative memory for image sequences. Available at OSF: <https://doi.org/10.17605/OSF.IO/TBGVC>
