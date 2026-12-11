@@ -1,0 +1,38 @@
+---
+title: "Projects"
+format: html
+toc: false
+---
+Here, you can access some of my open materials belonging to various academic and non-academic projects. Since I primarily work in Quarto, you will come across a lot of code scripts from RStudio. 
+
+# Academic Research
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .project-card}
+### Verification Report: Mutual interplay between cognitive offloading and secondary task performance
+This repository contains analysis scripts and supplementary material for a Verification Report, prepared in collaboration with a peer who is credited in the repository. This contains analyses scripts as well as a comprehensive README.
+
+::: {.project-tags}
+[Bayesian Regression]{.project-tag} [Reproducible Science]{.project-tag} [Open Science]{.project-tag}
+:::
+
+::: {.project-links}
+[View on GitHub](https://github.com/DhruvAggarwal2002/VR_DA_SB_COGOFF){.btn .btn-sm .btn-outline-primary target="_blank"}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6 .project-card}
+### Internet Browsing Behaviour And Its Influence On Cognitive Processing Among Indian College Students
+This repository contains analysis scripts and supplementary material for a manuscript currently under peer review. This contains data and analyses scripts from a multifactorial eye-tracking experiment. A README is available in the Wiki for the project.
+
+::: {.project-tags}
+[Bayesian Regression]{.project-tag} [Visualization in R]{.project-tag} [Open Science]{.project-tag}
+:::
+
+::: {.project-links}
+[View on OSF](https://doi.org/10.17605/OSF.IO/Z2GNK){.btn .btn-sm .btn-outline-primary target="_blank"}
+:::
+:::
+
+:::

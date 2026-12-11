@@ -10,6 +10,8 @@ website:
         text: Home
       - href: research.qmd
         text: Research
+      - href: projects.qmd
+        text: Projects
       - href: resources.qmd
         text: Resources
 format:
