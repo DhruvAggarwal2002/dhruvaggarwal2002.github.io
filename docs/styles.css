@@ -3,15 +3,16 @@
 .project-card {
   display: flex;
   flex-direction: column;
-  border: 1px solid rgba(0, 0, 0, 0.12);
+  border: 1px solid var(--bs-border-color);
   border-radius: 10px;
   padding: 1.25rem;
+  background-color: var(--bs-body-bg);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .project-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 .project-card h3 {
@@ -27,10 +28,17 @@
 
 .project-tag {
   font-size: 0.78rem;
-  padding: 0.2rem 0.6rem;
+  padding: 0.2rem 0.65rem;
   border-radius: 999px;
-  background-color: #f1f3f5;
-  color: #333;
+  background-color: #eef2f6;
+  border: 1px solid #d0d7de;
+  color: #1f2937;
+}
+
+body.quarto-dark .project-tag {
+  background-color: rgba(42, 159, 214, 0.14);
+  border-color: rgba(42, 159, 214, 0.38);
+  color: #e2e8f0;
 }
 
 .project-links {

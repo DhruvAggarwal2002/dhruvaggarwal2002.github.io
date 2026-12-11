@@ -5,7 +5,7 @@ toc: false
 ---
 Here, you can access some of my open materials belonging to various academic and non-academic projects. Since I primarily work in Quarto, you will come across a lot of code scripts from RStudio. 
 
-# Academic Research
+## Academic Research
 
 ::: {.grid}
 

@@ -11,7 +11,14 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Here, you can access some of my open materials belonging to various academic and non-academic projects. Since I primarily work in Quarto, you will come across a lot of code scripts from RStudio.\n\nAcademic Research\n\n\nVerification Report: Mutual interplay between cognitive offloading and secondary task performance\nThis repository contains analysis scripts and supplementary material for a Verification Report, prepared in collaboration with a peer who is credited in the repository. This contains analyses scripts as well as a comprehensive README.\n\nBayesian Regression Reproducible Science Open Science\n\n\nView on GitHub\n\n\n\nInternet Browsing Behaviour And Its Influence On Cognitive Processing Among Indian College Students\nThis repository contains analysis scripts and supplementary material for a manuscript currently under peer review. This contains data and analyses scripts from a multifactorial eye-tracking experiment. A README is available in the Wiki for the project.\n\nBayesian Regression Visualization in R Open Science\n\n\nView on OSF"
+    "text": "Here, you can access some of my open materials belonging to various academic and non-academic projects. Since I primarily work in Quarto, you will come across a lot of code scripts from RStudio."
+  },
+  {
+    "objectID": "projects.html#academic-research",
+    "href": "projects.html#academic-research",
+    "title": "Projects",
+    "section": "Academic Research",
+    "text": "Academic Research\n\n\nVerification Report: Mutual interplay between cognitive offloading and secondary task performance\nThis repository contains analysis scripts and supplementary material for a Verification Report, prepared in collaboration with a peer who is credited in the repository. This contains analyses scripts as well as a comprehensive README.\n\nBayesian Regression Reproducible Science Open Science\n\n\nView on GitHub\n\n\n\nInternet Browsing Behaviour And Its Influence On Cognitive Processing Among Indian College Students\nThis repository contains analysis scripts and supplementary material for a manuscript currently under peer review. This contains data and analyses scripts from a multifactorial eye-tracking experiment. A README is available in the Wiki for the project.\n\nBayesian Regression Visualization in R Open Science\n\n\nView on OSF"
   },
   {
     "objectID": "research.html",
